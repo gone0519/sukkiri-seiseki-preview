@@ -142,6 +142,11 @@ section { padding-block: clamp(56px, 8vw, 96px); }
 .btn--gold:hover { background: var(--gold-d); }
 .btn--white { background: #fff; color: var(--navy); }
 .btn--line { background: var(--line); color: #fff; }
+/* WEB予約（ホットペッパー）：白地では深いグリーン、グリーンの帯の上ではオレンジ */
+.btn--web { background: var(--navy); color: #fff; }
+.btn--web:hover { background: var(--navy-d); }
+.offer .btn--web, .last-cta .btn--web { background: var(--cyan); }
+.offer .btn--web:hover, .last-cta .btn--web:hover { background: var(--cyan-d); }
 .btn--outline { background: #fff; color: var(--navy); border-color: var(--navy); }
 .btn--outline:hover { background: var(--navy); color: #fff; }
 .btn--tel { color: var(--navy); font-family: var(--f-en); font-size: 19px; padding: 8px 18px; }
@@ -1613,6 +1618,9 @@ section { padding-block: clamp(56px, 8vw, 96px); }
 .howto__card--tel  { border-color: var(--navy); }
 .howto__card--line { border-color: var(--line); }
 .howto__card--walk { border-color: var(--cyan); }
+.howto__card--web  { border-color: var(--navy-l); }
+.howto__card--web .howto__num { background: var(--navy-d); }
+.howto__card--web .howto__ico { color: var(--navy-l); }
 .howto__num {
   position: absolute;
   top: -17px;
