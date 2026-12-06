@@ -352,6 +352,64 @@
 .check__foot b { color: var(--cyan-d); }
 @media (max-width: 767px) { .check__list { grid-template-columns: 1fr; } }
 
+/* 症状別カード（肩こり／腰痛／ぎっくり腰を1ページで扱うLP用） */
+.symcards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+.symcard {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 2px solid var(--cyan);
+  border-radius: var(--r);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  scroll-margin-top: calc(var(--hd-h) + 16px);
+}
+.symcard > img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--cyan-l); }
+.symcard__body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+.symcard__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--f-serif);
+  font-size: 21px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.symcard__title span {
+  font-family: var(--f-en);
+  font-size: 13px;
+  color: #fff;
+  background: var(--navy);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+.symcard .check__list { grid-template-columns: 1fr; gap: 0; }
+.symcard .check__list li { padding: 11px 0 11px 36px; font-size: 14.5px; line-height: 1.6; }
+.symcard .check__list li::before { width: 20px; height: 20px; }
+.symcard .check__list li::after { left: 8px; width: 6px; height: 11px; }
+.symcard__note {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--red);
+  font-weight: 700;
+}
+.symcard__note b { background: linear-gradient(transparent 60%, #ffe0b2 60%); }
+.symcard--urgent { border-color: var(--red); }
+.symcard--urgent .symcard__title span { background: var(--red); }
+.symcards + .check__foot { margin-top: 34px; }
+@media (max-width: 899px) {
+  .symcards { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; }
+  .symcard { display: grid; grid-template-columns: 38% 1fr; }
+  .symcard > img { height: 100%; aspect-ratio: auto; }
+  .symcard__body { padding: 14px 16px 16px; }
+}
+@media (max-width: 479px) {
+  .symcard { display: flex; }
+  .symcard > img { aspect-ratio: 16 / 9; height: auto; }
+}
+
 /* ==========================================================================
    CAUSE（原因の解説）
    ========================================================================== */
